@@ -12,7 +12,7 @@
 ## Contents
 
 - [Overview](#overview)
-- [Overview](#project-evolution)
+- [Project Evolution](#project-evolution)
 - [Repository Structure](#repository-structure)
 - [Hardware](#hardware)
 - [Machine Language](#machine-language)
@@ -143,7 +143,6 @@ Input
 Program.asm
 ```
 
-↓
 
 Output
 
