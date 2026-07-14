@@ -1,0 +1,8 @@
+{
+    "files.associations": {
+        "binlib.h": "c",
+        "ctype.h": "c",
+        "mnemonicslib.h": "c",
+        "algorithm": "c"
+    }
+}

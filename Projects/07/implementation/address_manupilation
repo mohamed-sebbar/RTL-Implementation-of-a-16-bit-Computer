@@ -1,0 +1,28 @@
+// addr=LCL+2, SP--, *addr=*SP
+
+//Hack asm Implementation:
+
+
+@2
+D=A
+@addr
+M=D   // now addr= 2
+
+@LCL
+D=M
+@addr
+M=M+D // now it's addr=2+LCL
+
+//SP--
+@SP
+M=M-1
+
+//*addr=*SP
+@SP
+A=M
+D=M
+
+@addr
+A=M
+M=D
+
