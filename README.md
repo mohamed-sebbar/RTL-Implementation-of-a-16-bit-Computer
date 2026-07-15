@@ -55,7 +55,7 @@ This repository will continue to evolve beyond the original Nand2Tetris implemen
 The following diagram illustrates the progressive construction of the Hack computer platform, from elementary digital logic to a complete software toolchain.
 
 <p align="center">
-    <img src="Documentation/project-evolution.png" alt="Hack Computer System Evolution" width="1000">
+    <img src="Documentation/Architecture/project-evolution.png" alt="Hack Computer System Evolution" width="1000">
 </p>
 
 ---
@@ -93,7 +93,7 @@ Gate-Level-Implementation-of-a-16-bit-Computer
 Quick access:
 
 - 📁 [Projects](Projects/)
-- 📁 [Digital Lab](Digital lab/)
+- 📁 [Digital Lab](Digital%20lab/)
 - 📁 [Documentation](Documentation/)
 
 ---
