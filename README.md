@@ -93,7 +93,7 @@ Gate-Level-Implementation-of-a-16-bit-Computer
 Quick access:
 
 - 📁 [Projects](Projects/)
-- 📁 [Digital Lab](Digital%20lab/)
+- 📁 [Digital Lab](Digital%20Lab/)
 - 📁 [Documentation](Documentation/)
 
 ---
