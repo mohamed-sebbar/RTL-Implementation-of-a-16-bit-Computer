@@ -20,7 +20,7 @@
 - [Virtual Machine Translator](#virtual-machine-translator)
 - [Implemented Projects](#implemented-projects)
 - [Technologies](#technologies)
-- [Future Improvements](#future-improvements)
+- [Project Status](#project-status)
 - [References](#references)
 - [License](#license)
 - [Author](#author)
@@ -46,6 +46,8 @@ The repository includes:
 
 Each project was validated using the official Nand2Tetris testing framework.
 
+This repository will continue to evolve beyond the original Nand2Tetris implementation. See [Project Status](#project-status) for more info.
+
 ---
 
 ## Project Evolution
@@ -61,7 +63,7 @@ The following diagram illustrates the progressive construction of the Hack compu
 # Repository Structure
 
 ```text
-RTL-Design-of-a-16-bit-Computer-System
+Gate-Level-Implementation-of-a-16-bit-Computer
 │
 ├── Projects
 │   ├── 01
@@ -75,7 +77,14 @@ RTL-Design-of-a-16-bit-Computer-System
 │   │   └── vm-translator
 │   └── 08
 │
+├── Digital Lab
+│   ├── Arithmetic Lab
+│   ├── Basic Logic Gates Lab
+│   └── Memory Lab
+│
 ├── Documentation
+│   ├── Architecture
+│   └── Gate Level Diagrams
 │
 ├── README.md
 └── LICENSE
@@ -84,6 +93,7 @@ RTL-Design-of-a-16-bit-Computer-System
 Quick access:
 
 - 📁 [Projects](Projects/)
+- 📁 [Digital Lab](Digital lab/)
 - 📁 [Documentation](Documentation/)
 
 ---
@@ -214,18 +224,27 @@ Program.hack
 
 ---
 
-# Future Improvements
 
-Planned additions include:
+## Project Status
 
-- Computer architecture diagrams
-- CPU block diagrams
-- ALU visualization
-- Logic gate hierarchy
-- Hardware Simulator screenshots
-- VM translation diagrams
-- Project-specific documentation
-- Makefile support
+🟢 Completed
+- Hardware Description Language (HDL) implementation
+- Logic gate library
+- Arithmetic components
+- Sequential logic and memory hierarchy
+- CPU implementation
+- Computer implementation
+- Assembler
+- VM Translator (Part I)
+- Digital Lab schematics
+
+🟡 In Progress
+- Documentation and architecture diagrams
+
+⚪ Planned
+- FPGA implementation
+- FPGA timing/resource analysis
+- Open-source ASIC implementation
 
 ---
 
